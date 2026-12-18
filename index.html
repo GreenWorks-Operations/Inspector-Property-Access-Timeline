@@ -1125,11 +1125,13 @@ function showAdminLogin() {
 }
 
 function checkAdminPass() {
-  if (document.getElementById('adminPassInput').value === ADMIN_PASSWORD) {
-    renderAdminDashboard();
+  const entered = (document.getElementById('adminPassInput').value || '').trim();
+  if (entered === ADMIN_PASSWORD) {
     showView('viewAdmin');
+    renderAdminDashboard();
   } else {
     document.getElementById('passError').style.display = 'block';
+    document.getElementById('passError').textContent = 'Incorrect password. Try again. (case-sensitive)';
   }
 }
 
