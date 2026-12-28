@@ -525,9 +525,9 @@
 
   /* ── Profile Card ── */
   .profile-card { background: white; border-radius: var(--radius); box-shadow: var(--shadow); margin-bottom: 0; overflow: hidden; }
-  .profile-card-header { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; cursor: pointer; background: var(--gw-green); border-radius: var(--radius) var(--radius) 0 0; }
-  .profile-card-header h4 { font-size: 14px; color: white; margin: 0; }
-  .profile-card-header span { color: white; }
+  .profile-card-header { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; cursor: pointer; background: linear-gradient(135deg, #c6a047 0%, #e8c96a 50%, #c6a047 100%); border-radius: var(--radius) var(--radius) 0 0; }
+  .profile-card-header h4 { font-size: 14px; color: #3a2a00; margin: 0; font-weight: 800; }
+  .profile-card-header span { color: #3a2a00; font-weight: 700; }
   .profile-card-body { padding: 0 16px 16px; display: none; }
   .profile-card-body.open { display: block; }
   .profile-field { margin-bottom: 12px; }
@@ -754,6 +754,17 @@
         </div>
       </div>
 
+      <!-- Profile Card -->
+      <div class="profile-card" id="profileCard" style="display:none;margin-bottom:16px;">
+        <div class="profile-card-header" onclick="toggleProfileCard()">
+          <h4>👤 Your Profile & Access Details</h4>
+          <span id="profileChevron">▾</span>
+        </div>
+        <div class="profile-card-body" id="profileCardBody">
+          <div id="profileCardContent"></div>
+        </div>
+      </div>
+
       <!-- BOR Quick-Reference Card -->
       <div class="bor-support-card" id="borSupportBanner" style="margin-bottom:16px;">
         <div class="bor-support-card-header">
@@ -781,17 +792,6 @@
             <div class="bsc-label">Counties Served</div>
             <div class="bsc-counties" id="bscCountiesVal"></div>
           </div>
-        </div>
-      </div>
-
-      <!-- Profile Card -->
-      <div class="profile-card" id="profileCard" style="display:none;margin-bottom:16px;">
-        <div class="profile-card-header" onclick="toggleProfileCard()">
-          <h4>👤 Your Profile & Access Details</h4>
-          <span id="profileChevron">▾</span>
-        </div>
-        <div class="profile-card-body" id="profileCardBody">
-          <div id="profileCardContent"></div>
         </div>
       </div>
 
