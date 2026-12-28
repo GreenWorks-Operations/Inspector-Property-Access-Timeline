@@ -1718,6 +1718,7 @@ function buildStageDetail(stage, done, isCurrent, displayNum) {
 
   // ── SECOND NOTE ───────────────────────────────────────────────────────────
   if (stage.note2) html += noteBox(stage.note2, stage.note2_type);
+  if (stage.id === 6) html += `<div style="background:#fff0f0;border-left:3px solid #c0392b;border-radius:0 8px 8px 0;padding:10px 14px;font-size:13px;color:#c0392b;font-weight:600;margin:10px 0;">⚠️ Only pay for BOR membership and SUPRA fees. Do not pay TREPAC, political funds, or any other optional fees at checkout — these will not be reimbursed.</div>`;
 
   // ── KB LINK ───────────────────────────────────────────────────────────────
   if (stage.kb) html += `<a class="kb-link" href="${stage.kb.url}" target="_blank">📋 ${stage.kb.label}</a>`;
